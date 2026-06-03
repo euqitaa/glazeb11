@@ -18,16 +18,16 @@ gaps:
   scale_with_dpi: true
 
   # Gap between adjacent windows
-  inner_gap: '5px'
+  inner_gap: '2px'
 
   outer_gap:
     # TOP MUST BE 0 — YASB registers as a Windows app bar (windows_app_bar: true)
     # so Windows already reserves the 30px bar height. Any top gap here
     # would add dead space between the bar and the first window.
-    top: '0px'
-    right: '5px'
-    bottom: '5px'
-    left: '5px'
+    top: '2px'
+    right: '2px'
+    bottom: '2px'
+    left: '2px'
 
 window_effects:
   focused_window:
@@ -49,7 +49,7 @@ window_effects:
 
   other_windows:
     border:
-      enabled: true
+      enabled: false
       width: 1
       # YASB dark border — matches --bar-dark-border (#303030)
       color: '#303030'
@@ -63,7 +63,7 @@ window_effects:
     # Slightly increased transparency to better blend with YASB's glassy bar
     transparency:
       enabled: true
-      opacity: '80%'               # was 92%
+      opacity: '90%'
 
 window_behavior:
   initial_state: 'tiling'
